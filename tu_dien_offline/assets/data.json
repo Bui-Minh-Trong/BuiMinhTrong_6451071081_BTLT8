@@ -1,0 +1,10 @@
+[
+  {"word": "hello", "meaning": "xin chào"},
+  {"word": "apple", "meaning": "quả táo"},
+  {"word": "cat", "meaning": "con mèo"},
+  {"word": "dog", "meaning": "con chó"},
+  {"word": "computer", "meaning": "máy tính"},
+  {"word": "software", "meaning": "phần mềm"},
+  {"word": "developer", "meaning": "lập trình viên"},
+  {"word": "database", "meaning": "cơ sở dữ liệu"}
+]
